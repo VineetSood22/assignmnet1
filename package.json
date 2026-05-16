@@ -1,0 +1,14 @@
+{
+  "name": "gatekeeper-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js gatekeeper for Code Academy students",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2"
+  }
+}
